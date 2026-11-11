@@ -1,0 +1,207 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Getting started — Stampass</title>
+  <meta name="description" content="Step-by-step guide to setting up Stampass Loyalty for your salon: sign in, invite staff, add customers to Apple Wallet and give stamps.">
+  <link rel="stylesheet" href="style.css">
+  <style>
+    .lead { font-size: 18px; color: var(--muted); margin: 0; }
+    .toc { background: var(--surface); border: 1px solid var(--border); border-radius: 12px; padding: 16px 20px; margin: 0 0 24px; }
+    .toc p { margin: 0 0 6px; font-weight: 600; }
+    .toc ol { margin: 0; padding-left: 22px; }
+    .step { border: 1px solid var(--border); border-radius: 12px; padding: 4px 20px 16px; margin-bottom: 16px; }
+    .step h2 { margin-top: 18px; margin-bottom: 2px; }
+    .who { margin: 0 0 8px; font-size: 13px; color: var(--muted); text-transform: uppercase; letter-spacing: 0.06em; }
+    .ui { background: var(--surface); border: 1px solid var(--border); border-radius: 5px; padding: 0 6px; font-weight: 600; white-space: nowrap; }
+    .note { background: var(--surface); border-left: 4px solid var(--accent); border-radius: 6px; padding: 10px 14px; margin: 14px 0 4px; font-size: 15px; }
+    dt { font-weight: 600; margin-top: 14px; }
+    dd { margin: 2px 0 0; color: var(--muted); }
+    code { font-size: 14px; }
+  </style>
+</head>
+<body>
+  <main class="container">
+    <header>
+      <p class="breadcrumb"><a href="index.html">Stampass</a> / Getting started</p>
+      <h1>Getting started</h1>
+      <p class="lead">Stampass turns your paper stamp card into a loyalty card in your customers' Apple Wallet. Your team gives stamps from an iPhone. Customers don't download anything.</p>
+    </header>
+
+    <nav class="toc" aria-label="Contents">
+      <p>In this guide</p>
+      <ol>
+        <li><a href="#need">What you need</a></li>
+        <li><a href="#setup">Get your salon set up</a></li>
+        <li><a href="#reward">Choose your reward</a></li>
+        <li><a href="#qr">Put your join QR on the counter</a></li>
+        <li><a href="#team">Invite your team</a></li>
+        <li><a href="#customers">Get customers onto the card</a></li>
+        <li><a href="#stamp">Give a stamp at checkout</a></li>
+        <li><a href="#redeem">When a customer earns a reward</a></li>
+        <li><a href="#reports">See how your salon is doing</a></li>
+        <li><a href="#faq">Questions from customers</a></li>
+        <li><a href="#trouble">Troubleshooting</a></li>
+      </ol>
+    </nav>
+
+    <section class="step" id="need">
+      <h2>What you need</h2>
+      <ul>
+        <li><strong>An iPhone (iOS 16 or later)</strong> for each team member who gives stamps. Scanning uses the rear camera, so it does not work on iPads without one.</li>
+        <li><strong>An internet connection.</strong> If the wifi drops, scans are saved on the phone and sent automatically when you're back online.</li>
+        <li><strong>Customers need an iPhone with Apple Wallet.</strong> Android phones (Google Wallet) are not supported yet.</li>
+      </ul>
+    </section>
+
+    <section class="step" id="setup">
+      <h2>1. Get your salon set up</h2>
+      <p class="who">Salon owner · once</p>
+      <p>During the pilot we set up every salon personally. Email <a href="mailto:skyline140189@gmail.com">skyline140189@gmail.com</a> with:</p>
+      <ul>
+        <li>your salon's name and address</li>
+        <li>the email address you want to sign in with</li>
+      </ul>
+      <p>We create your salon and your owner login, then send you your password and your salon's join link.</p>
+      <h3>Then sign in</h3>
+      <ol>
+        <li>Download <strong>Stampass Loyalty</strong> from the App Store.</li>
+        <li>Enter your <span class="ui">Email</span> and <span class="ui">Password</span>.</li>
+        <li>Tap <span class="ui">Sign in</span>.</li>
+      </ol>
+    </section>
+
+    <section class="step" id="reward">
+      <h2>2. Choose your reward</h2>
+      <p class="who">Salon owner</p>
+      <ol>
+        <li>Open the <span class="ui">Admin</span> tab and tap <span class="ui">Loyalty config</span>.</li>
+        <li>Set how many stamps earn a reward. The default is 8.</li>
+        <li>Write the <span class="ui">Reward description</span>, for example "Free gel manicure".</li>
+        <li>Tap <span class="ui">Save changes</span>.</li>
+      </ol>
+      <p>Only the owner can change the reward.</p>
+    </section>
+
+    <section class="step" id="qr">
+      <h2>3. Put your join QR on the counter</h2>
+      <p class="who">Salon owner · once</p>
+      <p>Your join link looks like <code>…/join/your-salon</code>. We send it to you when we set up your salon. Turn it into a QR code with any free QR generator, print it, and put it by the till, on the mirror, or on your price list.</p>
+      <p>Customers scan it with their iPhone camera and add the card themselves. Your team doesn't need to do anything.</p>
+    </section>
+
+    <section class="step" id="team">
+      <h2>4. Invite your team</h2>
+      <p class="who">Salon owner or manager</p>
+      <ol>
+        <li>Open <span class="ui">Admin</span> → <span class="ui">Manage staff</span>, then tap <span class="ui">+</span>.</li>
+        <li>Enter the <span class="ui">Display name</span> and choose a <span class="ui">Role</span>: manager, tech, receptionist or viewer. Only owners can add another owner.</li>
+        <li>Tap <span class="ui">Invite</span>, then <span class="ui">Share token</span>, and send the code to your new team member.</li>
+        <li>Email us their email address so we can create their login.</li>
+      </ol>
+      <h3>The new team member then</h3>
+      <ol>
+        <li>Downloads <strong>Stampass Loyalty</strong> and enters the email and password we sent them.</li>
+        <li>Taps <span class="ui">I have an invite code</span> and pastes the code.</li>
+        <li>Taps <span class="ui">Sign in</span>. Each code works once.</li>
+      </ol>
+      <h3>When someone leaves</h3>
+      <p>Open <span class="ui">Admin</span> → <span class="ui">Manage staff</span>, tap their name, turn off <span class="ui">Active</span> and tap <span class="ui">Save changes</span>. Their app signs them out the next time they use it. You can't deactivate your own account.</p>
+    </section>
+
+    <section class="step" id="customers">
+      <h2>5. Get customers onto the card</h2>
+      <p class="who">Anyone on the team</p>
+      <h3>The customer joins by themselves (fastest)</h3>
+      <ol>
+        <li>The customer points their iPhone camera at your counter QR and taps the link.</li>
+        <li>They enter their first name and mobile number (email is optional) and tap <span class="ui">Get my stamp card</span>.</li>
+        <li>They tap <span class="ui">Add to Apple Wallet</span>. Done.</li>
+      </ol>
+      <h3>Or add them yourself</h3>
+      <ol>
+        <li>Open the <span class="ui">Customers</span> tab and tap <span class="ui">+</span>.</li>
+        <li>Enter their <span class="ui">First name</span> and <span class="ui">Phone</span>, then tap <span class="ui">Create + generate pass</span>.</li>
+        <li>Use the share button to send them the link by Messages, WhatsApp or AirDrop. They open it on their iPhone and tap <span class="ui">Add to Apple Wallet</span>.</li>
+      </ol>
+    </section>
+
+    <section class="step" id="stamp">
+      <h2>6. Give a stamp at checkout</h2>
+      <p class="who">Anyone on the team</p>
+      <h3>Option A: you scan the customer</h3>
+      <ol>
+        <li>The customer opens their Stampass card in Apple Wallet.</li>
+        <li>Open the <span class="ui">Scan</span> tab and point the camera at the QR code on their card.</li>
+        <li>The stamp is added to your name, and the card on their phone updates within a few seconds.</li>
+      </ol>
+      <p class="note"><strong>"Already counted"</strong> means that card was scanned in the last 30 seconds, so the stamp was not added twice. This stops two people stamping the same visit.</p>
+      <h3>Option B: the customer scans you</h3>
+      <ol>
+        <li>Open the <span class="ui">My QR</span> tab and show your screen to the customer.</li>
+        <li>They scan it with their iPhone camera and tap the link. The first time on a new phone, they enter their mobile number and tap <span class="ui">Add my stamp</span>.</li>
+        <li>The stamp is counted for you. Your QR refreshes every few minutes. If a customer sees "That QR has expired", wait for it to refresh and scan again.</li>
+      </ol>
+    </section>
+
+    <section class="step" id="redeem">
+      <h2>7. When a customer earns a reward</h2>
+      <p class="who">Anyone on the team</p>
+      <p>After each scan, the app shows the customer's total stamps. When they reach your target, give them the reward.</p>
+      <p class="note">Clearing the card after a reward is coming to the app in the next update. Until then, email us the customer's name and we'll reset their card for you.</p>
+    </section>
+
+    <section class="step" id="reports">
+      <h2>8. See how your salon is doing</h2>
+      <p class="who">Salon owner or manager</p>
+      <ul>
+        <li><span class="ui">Admin</span> → <span class="ui">Productivity &amp; retention</span>: visits and customers per team member, and how many customers come back. Tap <span class="ui">Refresh</span> to load the latest figures.</li>
+        <li><span class="ui">Admin</span> → <span class="ui">Export CSV</span>: download your visits, redemptions or customers as a spreadsheet.</li>
+        <li><span class="ui">Customers</span> → a customer's name: their full visit history and who served them.</li>
+      </ul>
+    </section>
+
+    <section class="step" id="faq">
+      <h2>Questions from customers</h2>
+      <dl>
+        <dt>Do I need to download an app?</dt>
+        <dd>No. The card lives in Apple Wallet, which is already on your iPhone.</dd>
+        <dt>I have an Android phone.</dt>
+        <dd>Android isn't supported yet. It's on our list.</dd>
+        <dt>My stamp hasn't shown up.</dt>
+        <dd>Give it a minute and check you have signal. You can also open the card in Wallet, tap the ••• button, and pull down to refresh.</dd>
+        <dt>How do I remove the card or delete my details?</dt>
+        <dd>To remove the card, open it in Wallet, tap ••• and choose Remove Pass. To delete your details completely, ask the salon or email us.</dd>
+      </dl>
+    </section>
+
+    <section class="step" id="trouble">
+      <h2>Troubleshooting</h2>
+      <dl>
+        <dt>"Email or password is wrong."</dt>
+        <dd>Check the details we sent you. If you've forgotten your password, email us and we'll reset it.</dd>
+        <dt>Sign-in says no staff account is linked.</dt>
+        <dd>Your login works but isn't attached to a salon yet. Ask your owner for an invite code and enter it under <span class="ui">I have an invite code</span>.</dd>
+        <dt>Sign-in says the staff account is inactive.</dt>
+        <dd>Your owner has turned your account off. Ask them to turn <span class="ui">Active</span> back on.</dd>
+        <dt>The Scan tab shows no camera.</dt>
+        <dd>Allow camera access in the iPhone's Settings → Stampass Loyalty → Camera. Scanning needs a real iPhone with a rear camera.</dd>
+        <dt>"Could not connect to the server."</dt>
+        <dd>Check the phone's internet connection. Any scans you make are saved and sent automatically once you're back online.</dd>
+      </dl>
+    </section>
+
+    <p>Still stuck? Email <a href="mailto:skyline140189@gmail.com">skyline140189@gmail.com</a>. We usually reply within one business day.</p>
+
+    <nav>
+      <a href="index.html">&larr; Back to Stampass</a>
+      <span>·</span>
+      <a href="support.html">Support</a>
+      <span>·</span>
+      <a href="privacy.html">Privacy Policy</a>
+    </nav>
+    <footer>&copy; 2026 Stampass. All rights reserved.</footer>
+  </main>
+</body>
+</html>
